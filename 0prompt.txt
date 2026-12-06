@@ -1,0 +1,7 @@
+cambiar activos1.js por panel1.js
+modificar unicamente el codigo de panel1.html
+quitar texto refresco en y colocar el contador regresivo sin dejar espacio con los activos y alineado a la derecha.
+en la misma linea del contador regresivo colodar el precio del dolar blue, y luego el Fear & greed, usar como referencia el codigo del archivo indicadores.html 
+
+cambiar contador regresivo a 5 minutos
+
